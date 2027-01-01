@@ -12,11 +12,11 @@ void displayStudents(Student s[], int count) {
         cout << "Marks: " << s[i].marks << endl;
         cout << "Attendance: " << s[i].attendance << "%\n";
     }
-
+}
 
 // Search student
 void searchStudent(Student s[], int count) {
-    int roll
+    int roll;
 
     cout << "Enter Roll Number to Search: ";
     cin >> roll;
@@ -30,7 +30,7 @@ void searchStudent(Student s[], int count) {
         cout << "Roll Number: " << s[index].rollNo << endl;
         cout << "Marks: " << s[index].marks << endl;
         cout << "Attendance: " << s[index].attendance << "%\n";
-    
+    }
 }
 
 // Update student record
@@ -49,7 +49,7 @@ void updateStudent(Student s[], int count) {
         cin >> s[index].name;
 
         cout << "Enter New Marks: ";
-        cin >> s[index].marks
+        cin >> s[index].marks;
 
         cout << "Enter New Attendance: ";
         cin >> s[index].attendance;
