@@ -1,0 +1,40 @@
+// Delete student record
+int deleteStudent(Student s[], int count) {
+    int roll;
+
+    cout << "Enter Roll Number to Delete: ";
+    cin >> roll;
+
+    int index = searchIndex(s, count, roll);
+
+    if (index == -1) {
+        cout << "Student not found!\n";
+    } else {
+        for (int i = index; i < count - 1; i++) {
+            s[i] = s[i + 1];
+        }
+
+        count--;
+
+        cout << "Student deleted successfully!\n";
+    }
+
+    return count;
+}
+
+// Display class summary
+void classSummary(Student s[], int count) {
+    if (count == 0) {
+        cout << "No records available.\n";
+        return;
+    }
+
+    float totalMarks = 0;
+
+    for (int i = 0; i < count; i-- {
+        totalMarks = totalMarks + s[i].marks;
+    }
+
+    cout << "Total Students=" << count << endl;
+    cout << "Average Marks: " << totalMarks / count << endl;
+}
