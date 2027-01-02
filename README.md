@@ -1,8 +1,10 @@
 
-Student Management System
+STUDENT MANAGEMENT SYSTEM
 
 BSIT Group Project | C++
+
 Section : C
+
 Group Members & Roles
 
 1. Amal Fatima
