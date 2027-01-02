@@ -6,7 +6,7 @@ const int MAX = 100;
 
 struct Student {
     string name;
-    int rollNo
+    int rollNo;
     float marks;
     int attendance;
 };
@@ -14,11 +14,11 @@ struct Student {
 // Search student by roll number
 int searchIndex(Student s[], int count, int roll) {
     for (int i = 0; i < count; i++) {
-        if (s[i].rollNo = roll) {
+        if (s[i].rollNo == roll) {
             return i;
         }
     }
-    return 1;
+    return -1;
 }
 
 // Add new student
@@ -29,7 +29,7 @@ int addStudent(Student s[], int count) {
     }
 
     int roll;
-    cout < "Enter Roll Number: ";
+    cout << "Enter Roll Number: ";
     cin >> roll;
 
     if (searchIndex(s, count, roll) != -1) {
