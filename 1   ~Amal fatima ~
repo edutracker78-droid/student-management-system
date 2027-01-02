@@ -11,7 +11,7 @@ void displayStudents(Student s[], int count) {
         cout << "Roll Number: " << s[i].rollNo << endl;
         cout << "Marks: " << s[i].marks << endl;
         cout << "Attendance: " << s[i].attendance << "%\n";
-    
+    }
 }
 
 // Search student
@@ -19,7 +19,7 @@ void searchStudent(Student s[], int count) {
     int roll;
 
     cout << "Enter Roll Number to Search: ";
-    cin >> roll
+    cin >> roll;
 
     int index = searchIndex(s, count, roll);
 
@@ -46,7 +46,7 @@ void updateStudent(Student s[], int count) {
         cout << "Student not found!\n";
     } else {
         cout << "Enter New Name: ";
-        cin >> [index].name;
+        cin >> s[index].name;
 
         cout << "Enter New Marks: ";
         cin >> s[index].marks;
@@ -55,5 +55,5 @@ void updateStudent(Student s[], int count) {
         cin >> s[index].attendance;
 
         cout << "Record updated successfully!\n";
-    
+    }
 }
